@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AMEN CLINIC | Home-Centered Medical Clinic</title>
+  <!-- Links to your separate CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">AMEN CLINIC</div>
+      <ul class="nav-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#book" class="btn-primary">Request a Visit</a>
+    </nav>
+  </header>
+
+  <!-- Hero Banner -->
+  <div class="hero">
+    <div class="hero-content">
+      <h1>AMEN CLINIC: Quality Medical Care in the Comfort of Your Home</h1>
+      <p>Unable to travel to a hospital or clinic? Our licensed doctors, nurses, and specialists bring personalized healthcare directly to your doorstep.</p>
+      <a href="#book" class="btn-primary">Schedule a Home Visit</a>
+    </div>
+  </div>
+
+  <!-- Services Section -->
+  <section id="services">
+    <h2 class="section-title">Our Home Care Services</h2>
+    <p class="section-subtitle">Comprehensive medical attention from AMEN CLINIC tailored for homebound, elderly, and recovering patients.</p>
+    
+    <div class="services-grid">
+      <div class="service-card">
+        <h3>Doctor House Calls</h3>
+        <p>General medical checkups, diagnosis, and prescription management performed by experienced physicians in your living room.</p>
+      </div>
+      <div class="service-card">
+        <h3>Skilled Nursing Care</h3>
+        <p>Wound dressing, IV therapy, vital signs monitoring, injections, and post-surgical care provided by certified nurses.</p>
+      </div>
+      <div class="service-card">
+        <h3>Home Lab & Diagnostics</h3>
+        <p>Convenient at-home blood sample collection, ECGs, and portable diagnostic tests with fast digital results.</p>
+      </div>
+      <div class="service-card">
+        <h3>Physiotherapy & Rehab</h3>
+        <p>Personalized mobility exercises and physical therapy sessions to help patients recover strength safely at home.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works Section -->
+  <section id="how-it-works">
+    <h2 class="section-title">How It Works</h2>
+    <p class="section-subtitle">Getting medical care at home from AMEN CLINIC takes just three simple steps.</p>
+    
+    <div class="steps-container">
+      <div class="step">
+        <div class="step-number">1</div>
+        <h3>Book Online or Call</h3>
+        <p>Fill out the appointment request form below with your symptoms, address, and preferred visit time.</p>
+      </div>
+      <div class="step">
+        <div class="step-number">2</div>
+        <h3>Care Team Dispatch</h3>
+        <p>AMEN CLINIC's medical coordinator confirms your appointment and assigns the right specialist for your needs.</p>
+      </div>
+      <div class="step">
+        <div class="step-number">3</div>
+        <h3>Receive Care at Home</h3>
+        <p>Our medical professional arrives on time with all necessary portable equipment to treat you safely.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Appointment Booking Form -->
+  <section id="book">
+    <div class="booking-section">
+      <h2 class="section-title">Request a Home Visit</h2>
+      <p class="section-subtitle">Complete the form below and AMEN CLINIC's medical coordinator will contact you shortly.</p>
+
+      <form id="visitForm">
+        <div class="form-group">
+          <label for="patientName">Patient Full Name *</label>
+          <input type="text" id="patientName" required placeholder="Enter patient's full name">
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number *</label>
+          <input type="tel" id="phone" required placeholder="e.g., +251 911 000 000">
+        </div>
+
+        <div class="form-group">
+          <label for="address">Home Address / Neighborhood *</label>
+          <input type="text" id="address" required placeholder="Sub-city, street, or nearby landmark">
+        </div>
+
+        <div class="form-group">
+          <label for="service">Type of Care Needed *</label>
+          <select id="service" required>
+            <option value="">-- Select a Service --</option>
+            <option value="doctor">General Doctor Consultation</option>
+            <option value="nursing">Skilled Nursing Care</option>
+            <option value="lab">At-Home Lab Test</option>
+            <option value="physio">Physiotherapy / Rehabilitation</option>
+            <option value="elderly">Routine Elderly Care</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="date">Preferred Date *</label>
+          <input type="date" id="date" required>
+        </div>
+
+        <div class="form-group">
+          <label for="notes">Brief Description of Condition (Optional)</label>
+          <textarea id="notes" rows="3" placeholder="Tell us briefly about the patient's symptoms or mobility needs..."></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary btn-full">Submit Visit Request</button>
+      </form>
+
+      <div id="confirmation-msg">
+        Thank you! Your home visit request for AMEN CLINIC has been received. Our care coordinator will call you shortly to confirm.
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <p><strong>AMEN CLINIC</strong></p>
+    <p>24/7 Care Line: +251 911 123 456 | Email: care@amenclinic.com</p>
+    <p><em>Note: For life-threatening emergencies, please contact local emergency ambulance services immediately.</em></p>
+  </footer>
+
+  <!-- Simple Script for Form Feedback -->
+  <script>
+    document.getElementById('visitForm').addEventListener('submit', function(event) {
+      event.preventDefault();
+      document.getElementById('confirmation-msg').style.display = 'block';
+      this.reset();
+    });
+  </script>
+
+</body>
+</html>
